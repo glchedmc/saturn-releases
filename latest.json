@@ -1,23 +1,23 @@
 {
-  "version": "0.1.23",
-  "tag": "v0.1.23",
-  "publishedAt": "2026-12-15T21:33:30.505Z",
-  "notes": "Saturn 0.1.23",
+  "version": "0.1.24",
+  "tag": "v0.1.24",
+  "publishedAt": "2026-12-15T22:54:34.077Z",
+  "notes": "Saturn 0.1.24",
   "assets": {
     "mac-arm64": {
-      "name": "Saturn-0.1.23-arm64.zip",
-      "sha256": "12345856bdf19bfbbb16b645b4d056b6daf3f896b93f6c719d26ac20c3581e57",
-      "size": 97469107
+      "name": "Saturn-0.1.24-arm64.zip",
+      "sha256": "7a2968b99b44739b76038843a4fe5006a19b015b223be4421d7fdbc20c1cc6b8",
+      "size": 97212402
     },
     "linux-appimage": {
-      "name": "Saturn-0.1.23-x86_64.AppImage",
-      "sha256": "013afb9fba32426b090ea68246c7c88784a72906272b96fbed6d176edeb24a56",
-      "size": 94117864
+      "name": "Saturn-0.1.24-x86_64.AppImage",
+      "sha256": "c624bf2c2ad11a5a4294c3fcf03ff89cef7ec043f9f9226f48d63b0a82bb730c",
+      "size": 93978600
     },
     "linux-lite-appimage": {
-      "name": "Saturn-Lite-0.1.23-x86_64.AppImage",
-      "sha256": "deed2aa31872165fc45257a458f9959182b0fe2c06f4df163e547a9b9d33a9af",
-      "size": 98619368
+      "name": "Saturn-Lite-0.1.24-x86_64.AppImage",
+      "sha256": "bb75fbe78db8c1974c395488bb6a96c697ab2792ea72b6db8a112bc9853d4a90",
+      "size": 98500584
     }
   }
 }
