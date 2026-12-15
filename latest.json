@@ -1,0 +1,23 @@
+{
+  "version": "0.1.23",
+  "tag": "v0.1.23",
+  "publishedAt": "2026-12-15T21:33:30.505Z",
+  "notes": "Saturn 0.1.23",
+  "assets": {
+    "mac-arm64": {
+      "name": "Saturn-0.1.23-arm64.zip",
+      "sha256": "12345856bdf19bfbbb16b645b4d056b6daf3f896b93f6c719d26ac20c3581e57",
+      "size": 97469107
+    },
+    "linux-appimage": {
+      "name": "Saturn-0.1.23-x86_64.AppImage",
+      "sha256": "013afb9fba32426b090ea68246c7c88784a72906272b96fbed6d176edeb24a56",
+      "size": 94117864
+    },
+    "linux-lite-appimage": {
+      "name": "Saturn-Lite-0.1.23-x86_64.AppImage",
+      "sha256": "deed2aa31872165fc45257a458f9959182b0fe2c06f4df163e547a9b9d33a9af",
+      "size": 98619368
+    }
+  }
+}
