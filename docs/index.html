@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saturn · Download</title>
+<meta name="description" content="Download Saturn, a clean Minecraft Java launcher for macOS and Linux.">
+<meta name="theme-color" content="#07070c">
+<link rel="icon" href="saturn.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><span class="orb a"></span><span class="orb b"></span><span class="orb c"></span></div>
+
+<header class="nav glass">
+  <a class="brand" href="#top"><img src="saturn.svg" alt="" width="28" height="28"><span>Saturn</span></a>
+  <nav>
+    <a href="#downloads">Downloads</a>
+    <a href="#install">Install</a>
+    <a href="#changelog">Changelog</a>
+    <a class="gh" href="https://github.com/glchedmc/saturn-releases/releases" target="_blank" rel="noopener"><i data-lucide="github"></i><span>Releases</span></a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="logo" src="saturn.svg" alt="Saturn logo" width="132" height="132">
+    <h1>Saturn</h1>
+    <p class="tag">A clean, fast Minecraft Java launcher for Mac and Linux.</p>
+    <p class="ver" id="verLine"><span class="dot"></span><span id="verText">Loading the latest version…</span></p>
+
+    <div class="primary" id="primary">
+      <a class="btn big" id="primaryBtn" href="#downloads"><i data-lucide="download"></i><span id="primaryLabel">Download</span></a>
+      <p class="sub" id="primarySub"></p>
+    </div>
+  </section>
+
+  <section id="downloads" class="section">
+    <h2>Downloads</h2>
+    <p class="lead">Every file is the newest release. Pick your system.</p>
+    <div class="cards">
+      <article class="card glass" data-os="mac-arm">
+        <div class="card-head"><span class="ico"><i data-lucide="laptop"></i></span><div><h3>Mac</h3><p>Apple silicon · M1 or newer</p></div><span class="badge">Recommended</span></div>
+        <a class="btn" data-file="macArm" href="#"><i data-lucide="download"></i><span>Download .zip</span></a>
+        <a class="alt" data-file="macArmTar" href="#">or .tar.xz</a>
+      </article>
+      <article class="card glass" data-os="mac-intel">
+        <div class="card-head"><span class="ico"><i data-lucide="laptop"></i></span><div><h3>Mac</h3><p>Intel</p></div></div>
+        <a class="btn" data-file="macIntel" href="#"><i data-lucide="download"></i><span>Download .tar.xz</span></a>
+      </article>
+      <article class="card glass" data-os="linux">
+        <div class="card-head"><span class="ico"><i data-lucide="monitor"></i></span><div><h3>Linux</h3><p>AppImage · any distro</p></div></div>
+        <a class="btn" data-file="linuxApp" href="#"><i data-lucide="download"></i><span>Download AppImage</span></a>
+        <a class="alt" data-file="linuxTar" href="#">or .tar.xz</a>
+      </article>
+      <article class="card glass" data-os="linux-lite">
+        <div class="card-head"><span class="ico"><i data-lucide="feather"></i></span><div><h3>Linux Lite</h3><p>Lighter build for older PCs</p></div></div>
+        <a class="btn" data-file="liteApp" href="#"><i data-lucide="download"></i><span>Download Lite AppImage</span></a>
+        <a class="alt" data-file="liteDeb" href="#">or Lite .deb</a>
+      </article>
+    </div>
+
+    <details class="more glass">
+      <summary><i data-lucide="package"></i><span>Other Linux packages</span><i data-lucide="chevron-down" class="chev"></i></summary>
+      <div class="pkg-grid" id="pkgGrid"></div>
+    </details>
+  </section>
+
+  <section id="install" class="section">
+    <h2>Install</h2>
+    <div class="steps-wrap">
+      <div class="steps glass" data-os="mac">
+        <h3><i data-lucide="laptop"></i>Mac</h3>
+        <ol>
+          <li>Double-click the downloaded <code>.zip</code> to get <b>Saturn.app</b> (Intel: double-click the <code>.tar.xz</code>).</li>
+          <li>Drag <b>Saturn.app</b> into <b>Applications</b>.</li>
+          <li>Open Terminal and run:<br><span class="cmd"><code>xattr -cr /Applications/Saturn.app</code><button class="copy" data-copy="xattr -cr /Applications/Saturn.app" aria-label="Copy"><i data-lucide="copy"></i></button></span></li>
+          <li>Right-click (Control-click) Saturn → <b>Open</b> → <b>Open</b>. If macOS still blocks it, use System Settings → Privacy &amp; Security → <b>Open Anyway</b>.</li>
+        </ol>
+        <p class="note">Saturn isn't code-signed, so macOS quarantines the download. The <code>xattr</code> step clears that.</p>
+      </div>
+      <div class="steps glass" data-os="linux">
+        <h3><i data-lucide="monitor"></i>Linux</h3>
+        <ol>
+          <li><b>AppImage:</b> <span class="cmd"><code>chmod +x Saturn-*.AppImage &amp;&amp; ./Saturn-*.AppImage</code><button class="copy" data-copy="chmod +x Saturn-*.AppImage && ./Saturn-*.AppImage" aria-label="Copy"><i data-lucide="copy"></i></button></span></li>
+          <li><b>Debian / Ubuntu:</b> <code>sudo apt install ./Saturn-*amd64.deb</code></li>
+          <li><b>Fedora / openSUSE:</b> <code>sudo dnf install ./Saturn-*x86_64.rpm</code></li>
+          <li><b>Arch / Manjaro:</b> <code>sudo pacman -U ./Saturn-*x86_64.pacman</code></li>
+        </ol>
+        <p class="note">Needs a glibc-based 64-bit Linux (Ubuntu 20.04 or newer and similar). AppImage and Lite AppImage installs update themselves.</p>
+      </div>
+    </div>
+    <div class="updates glass">
+      <i data-lucide="refresh-cw"></i>
+      <p><b>Automatic updates.</b> Starting with 0.1.24, Saturn checks for new versions when it opens and every few hours, then updates and restarts itself. Turn it off or check by hand in Settings → About.</p>
+    </div>
+  </section>
+
+  <section id="changelog" class="section">
+    <h2>Changelog</h2>
+    <div class="log" id="log"></div>
+  </section>
+</main>
+
+<footer>
+  <img src="saturn.svg" alt="" width="20" height="20">
+  <span>Saturn by glchedmc · Not affiliated with Mojang or Microsoft. Minecraft is a trademark of Mojang Synergies AB.</span>
+  <a href="https://github.com/glchedmc/saturn-releases" target="_blank" rel="noopener">GitHub</a>
+</footer>
+
+<script src="lucide.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

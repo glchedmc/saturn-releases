@@ -1,0 +1,37 @@
+[
+  {
+    "version": "0.1.24",
+    "items": [
+      "Built-in updates: Saturn checks for new versions when it opens and every few hours, downloads the right file, checks it, then updates and restarts itself. Check by hand or turn automatic updates off in Settings → About.",
+      "This download page."
+    ]
+  },
+  {
+    "version": "0.1.23",
+    "items": [
+      "Fixed F3+H advanced tooltips: while advanced tooltips are on, the full vanilla tooltip is shown.",
+      "B (add waypoint) and C (zoom) no longer act while F3 is held, so F3+B and F3+C only do the vanilla action."
+    ]
+  },
+  {
+    "version": "0.1.22",
+    "items": [
+      "Block and item icons are drawn as real 3D models from your own Minecraft files, with crisp pixels and no background.",
+      "The playtime timer is back on the expanded now-playing card, and the thin line beside Play / Stop is gone."
+    ]
+  },
+  {
+    "version": "0.1.21",
+    "items": [
+      "While Minecraft runs, the Dock (Mac) and game window (Linux) show the instance icon.",
+      "The in-game pause menu matches the launcher's new look."
+    ]
+  },
+  {
+    "version": "0.1.20",
+    "items": [
+      "Each instance can have its own icon, picked from Minecraft's blocks and items.",
+      "Instances can be renamed."
+    ]
+  }
+]
