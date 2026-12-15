@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.1.25",
+    "items": [
+      "New look for the instance Game Settings page, with grouped cards for General, Icon and Look, Java and Memory, Mods, Game window and Advanced.",
+      "New Packs tab: browse and install resource packs and shaders from Modrinth, turn them on or off, and set which resource pack wins. Shaders on Fabric offer to install Iris and Sodium too.",
+      "Importing an instance no longer adds a duplicate Fabric API or companion, imported mods can be turned off from Saturn, and a failed import is cleaned up.",
+      "Safer saved sign-ins, instance folders and server lists (emoji in server names now work), and only one OBS connection at a time.",
+      "The sidebar logo is now the new thin-line Saturn planet."
+    ]
+  },
+  {
     "version": "0.1.24",
     "items": [
       "Built-in updates: Saturn checks for new versions when it opens and every few hours, downloads the right file, checks it, then updates and restarts itself. Check by hand or turn automatic updates off in Settings → About.",
