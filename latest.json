@@ -1,22 +1,22 @@
 {
-  "version": "0.1.24",
-  "tag": "v0.1.24",
-  "publishedAt": "2026-12-15T22:54:34.077Z",
-  "notes": "Saturn 0.1.24",
+  "version": "0.1.25",
+  "tag": "v0.1.25",
+  "publishedAt": "2026-12-15T23:27:56.588Z",
+  "notes": "Saturn 0.1.25 for macOS and Linux.\n\n- New look for the instance Game Settings page: grouped cards for General, Icon and Look, Java and Memory, Mods, Game window and Advanced.\n- New Packs tab on every instance: browse and install resource packs and shaders from Modrinth, turn them on or off, and set which resource pack wins. Choosing a shader on Fabric offers to install Iris and Sodium too.\n- Importing an instance no longer adds a second Fabric API or companion when the imported mods already have one. Imported mods can be turned off from Saturn, and a failed import is cleaned up.\n- Safer saved sign-ins, instance folders and server lists (emoji in server names now work), and only one OBS connection at a time.\n- The sidebar logo is now the new thin-line Saturn planet.\n\nMac: unzip, move Saturn.app to Applications, run `xattr -cr /Applications/Saturn.app`, then right-click and Open.\nDownload page: https://glchedmc.github.io/saturn-releases/",
   "assets": {
     "mac-arm64": {
-      "name": "Saturn-0.1.24-arm64.zip",
-      "sha256": "7a2968b99b44739b76038843a4fe5006a19b015b223be4421d7fdbc20c1cc6b8",
-      "size": 97212402
+      "name": "Saturn-0.1.25-arm64.zip",
+      "sha256": "053d5e98aa342f1dbbfb0d60b29da4472892b67ee3c1af4f457a20cfdf7ec269",
+      "size": 97216290
     },
     "linux-appimage": {
-      "name": "Saturn-0.1.24-x86_64.AppImage",
-      "sha256": "c624bf2c2ad11a5a4294c3fcf03ff89cef7ec043f9f9226f48d63b0a82bb730c",
-      "size": 93978600
+      "name": "Saturn-0.1.25-x86_64.AppImage",
+      "sha256": "1d7b512b77a7a1642e4d71655ee8114c914da36636bb7ab6f58c10743cf526ed",
+      "size": 93982696
     },
     "linux-lite-appimage": {
-      "name": "Saturn-Lite-0.1.24-x86_64.AppImage",
-      "sha256": "bb75fbe78db8c1974c395488bb6a96c697ab2792ea72b6db8a112bc9853d4a90",
+      "name": "Saturn-Lite-0.1.25-x86_64.AppImage",
+      "sha256": "38c52a1b47dc247d9560a304c55c0f336f961e8797624efc4e4b8f954f673e3d",
       "size": 98500584
     }
   }
