@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.1.26",
+    "items": [
+      "Apple Music-style look for the in-game menus and HUD: waypoints, the Saturn mods menu, the pause menu and Minecraft's own screens, plus the HUD pieces (FPS, coordinates, armor, keystrokes and waypoint labels).",
+      "GitHub tab in Discover: install your mods from your GitHub repos with one click and update them when you publish a new release.",
+      "Server Finder: type a server address and Saturn checks the neighboring IPs on the normal port and the port you typed, then lists the servers it finds so you can add them.",
+      "Title Screen tab: choose the background color with presets, a color picker or a hex code. The bottom bar is removed and the stop button moved to the top-left corner.",
+      "Fixed auto-updates failing the checksum check, so updates from 0.1.26 on install by themselves."
+    ]
+  },
+  {
     "version": "0.1.25",
     "items": [
       "New look for the instance Game Settings page, with grouped cards for General, Icon and Look, Java and Memory, Mods, Game window and Advanced.",
