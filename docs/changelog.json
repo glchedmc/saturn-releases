@@ -1,5 +1,13 @@
 [
   {
+    "version": "0.1.27",
+    "items": [
+      "Light Title Screen text is easier to read on the Light background.",
+      "The default instance icon is the dirt block.",
+      "Server Finder lists the players on each server, accepts extra ports and port ranges, and has a Near me scan around your own public IP."
+    ]
+  },
+  {
     "version": "0.1.26",
     "items": [
       "Apple Music-style look for the in-game menus and HUD: waypoints, the Saturn mods menu, the pause menu and Minecraft's own screens, plus the HUD pieces (FPS, coordinates, armor, keystrokes and waypoint labels).",
@@ -22,7 +30,7 @@
   {
     "version": "0.1.24",
     "items": [
-      "Built-in updates: Saturn checks for new versions when it opens and every few hours, downloads the right file, checks it, then updates and restarts itself. Check by hand or turn automatic updates off in Settings → About.",
+      "Built-in updates: Saturn checks for new versions when it opens and every few hours, downloads the right file, checks it, then updates and restarts itself. Check by hand or turn automatic updates off in Settings \u2192 About.",
       "This download page."
     ]
   },
