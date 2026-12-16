@@ -8,6 +8,16 @@
       "name": "Saturn-0.1.27-arm64.zip",
       "sha256": "2df26e57317195968fca44c6a97975ce7e2a1388a3333c04c1db625dffab61b7",
       "size": 97274958
+    },
+    "linux-appimage": {
+      "name": "Saturn-0.1.27-x86_64.AppImage",
+      "sha256": "72382f555d0ef559ec6cb97cbb2096a0891272b7ce42dff0df4b67a04461013d",
+      "size": 94035944
+    },
+    "linux-lite-appimage": {
+      "name": "Saturn-Lite-0.1.27-x86_64.AppImage",
+      "sha256": "0d3829ad19c4b356ca1332f665ae1a4cc9e4e2865bba8ed16c679c392eea232d",
+      "size": 98549736
     }
   }
 }
