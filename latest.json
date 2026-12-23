@@ -1,23 +1,13 @@
 {
-  "version": "0.1.27",
-  "tag": "v0.1.27",
-  "publishedAt": "2026-12-16T21:45:07.785Z",
-  "notes": "Light Title Screen text is easier to read. Default instance icon is the dirt block. Server Finder lists player names, accepts extra ports and port ranges, and has a Near me scan around your own public IP.",
+  "version": "0.1.28",
+  "tag": "v0.1.28",
+  "publishedAt": "2026-12-23T16:19:02.271Z",
+  "notes": "Pick which instance gets a mod when installing from Discover or GitHub (with an Always use last switch). Title-screen mods like Minecraft Wrapped now work on Saturn's title screen. GitHub tab adds Minecraft version and loader filters plus hiding mods. Server Finder pulls Discord/web links, reverse DNS hostnames, and cleaner online player chips. Default dirt block removed from launch covers and Play button, and clicking the bottom bar focuses the running Minecraft window.",
   "assets": {
     "mac-arm64": {
-      "name": "Saturn-0.1.27-arm64.zip",
-      "sha256": "2df26e57317195968fca44c6a97975ce7e2a1388a3333c04c1db625dffab61b7",
-      "size": 97274958
-    },
-    "linux-appimage": {
-      "name": "Saturn-0.1.27-x86_64.AppImage",
-      "sha256": "72382f555d0ef559ec6cb97cbb2096a0891272b7ce42dff0df4b67a04461013d",
-      "size": 94035944
-    },
-    "linux-lite-appimage": {
-      "name": "Saturn-Lite-0.1.27-x86_64.AppImage",
-      "sha256": "0d3829ad19c4b356ca1332f665ae1a4cc9e4e2865bba8ed16c679c392eea232d",
-      "size": 98549736
+      "name": "Saturn-0.1.28-arm64.zip",
+      "sha256": "52f6e355e58a9f3ba06545e0bbeec8700f48f0266a527b63cac5d72a938d9e66",
+      "size": 114533293
     }
   }
 }
