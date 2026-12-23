@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.1.28",
+    "items": [
+      "Instance picker when installing mods from Discover (Modrinth and CurseForge) or the GitHub tab, pre-selecting your last-used instance with an option to always use it.",
+      "Title-screen mods like Minecraft Wrapped now appear and work on Saturn's Clean title screen, with the Stop button moved to the bottom-left corner.",
+      "GitHub tab now checks all releases and paginates past 100 assets, and adds Minecraft version filters, loader filters, and Hide / Show hidden controls.",
+      "Server Finder now extracts Discord invites and website links, looks up reverse DNS hostnames, and displays cleaner online player chips.",
+      "Removed the default dirt block from instance launch covers and the Play button, and clicking the bottom bar now switches straight to your running Minecraft window."
+    ]
+  },
+  {
     "version": "0.1.27",
     "items": [
       "Light Title Screen text is easier to read on the Light background.",
@@ -30,7 +40,7 @@
   {
     "version": "0.1.24",
     "items": [
-      "Built-in updates: Saturn checks for new versions when it opens and every few hours, downloads the right file, checks it, then updates and restarts itself. Check by hand or turn automatic updates off in Settings \u2192 About.",
+      "Built-in updates: Saturn checks for new versions when it opens and every few hours, downloads the right file, checks it, then updates and restarts itself. Check by hand or turn automatic updates off in Settings → About.",
       "This download page."
     ]
   },
