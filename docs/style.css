@@ -141,3 +141,57 @@ footer a { margin-left: auto; color: var(--accent); }
   .hero { padding-top: 56px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } html { scroll-behavior: auto; } }
+
+/* ---------- The Christmas Update ---------- */
+.xmas-snow { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 30; }
+.xmas-lights { position: fixed; top: 0; left: 0; right: 0; height: 26px; pointer-events: none; z-index: 31; opacity: 0.92; }
+.xmas-lights svg { display: block; width: 100%; height: 26px; overflow: visible; }
+.xmas-bulb { animation: xmasTwinkle 2.6s ease-in-out infinite alternate; }
+@keyframes xmasTwinkle { from { opacity: 0.96; } to { opacity: 0.42; } }
+html.xmas-off .xmas-snow,
+html.xmas-off .xmas-lights,
+html.xmas-off .xmas-aurora,
+html.xmas-off .xmas-badge { display: none; }
+
+.xmas-toggle {
+  display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 999px; cursor: pointer;
+  color: var(--muted); font: inherit; font-size: 14px; font-weight: 520; background: transparent; border: 1px solid transparent;
+  transition: color .15s, background .15s, border-color .15s;
+}
+.xmas-toggle:hover { color: var(--text); background: rgba(255,255,255,0.07); }
+.xmas-toggle[aria-pressed="true"] { color: #bfe6ff; background: rgba(108,200,255,0.10); border-color: rgba(108,200,255,0.26); }
+.xmas-toggle svg { width: 15px; height: 15px; }
+
+.xmas-badge {
+  display: flex; width: max-content; align-items: center; gap: 8px; margin: 0 auto 24px; padding: 7px 15px; border-radius: 999px;
+  font-size: 13.5px; font-weight: 600; letter-spacing: 0.01em; color: #f4f8ff;
+  background: linear-gradient(120deg, rgba(108,200,255,0.16), rgba(255,215,106,0.14));
+  border: 1px solid rgba(191,230,255,0.22);
+  box-shadow: 0 8px 28px rgba(108,200,255,0.14), inset 0 1px 0 rgba(255,255,255,0.12);
+  backdrop-filter: blur(12px);
+}
+.xmas-badge svg { width: 14px; height: 14px; }
+.xmas-badge svg:first-child { color: #ffd76a; }
+.xmas-badge svg:last-child { color: #bfe6ff; }
+
+.hero { padding-top: 68px; position: relative; }
+.logo-wrap { position: relative; display: flex; width: max-content; align-items: center; justify-content: center; margin: 0 auto 6px; }
+.logo-wrap .logo { position: relative; z-index: 1; }
+.xmas-aurora {
+  position: absolute; inset: -56px -92px; border-radius: 50%; pointer-events: none; z-index: 0;
+  background:
+    radial-gradient(closest-side at 36% 44%, rgba(108,200,255,0.34), rgba(108,200,255,0) 70%),
+    radial-gradient(closest-side at 66% 56%, rgba(255,215,106,0.22), rgba(255,215,106,0) 68%),
+    radial-gradient(closest-side at 50% 50%, rgba(191,230,255,0.18), rgba(191,230,255,0) 75%);
+  filter: blur(22px);
+  animation: xmasAurora 9s ease-in-out infinite alternate;
+}
+@keyframes xmasAurora {
+  from { transform: scale(0.96) translateY(-2px); opacity: 0.82; }
+  to { transform: scale(1.06) translateY(3px); opacity: 1; }
+}
+
+@media (max-width: 680px) { .xmas-toggle span { display: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .xmas-bulb, .xmas-aurora { animation: none !important; }
+}

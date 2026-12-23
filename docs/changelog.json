@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.1.29",
+    "title": "The Christmas Update",
+    "items": [
+      "The Christmas Update: snow, twinkling string lights and a snowy winter look across the launcher and the in-game title screen, toggleable in Settings > Appearance.",
+      "Real 3D Minecraft winter mobs walk across the launcher, textured from your installed Minecraft jar, including the 26.4 Frostbite, Polar Bear, Snow Fox, Snow Golem and Snowy Wolf, plus your logged-in 3D player model throwing snowballs.",
+      "A lounging side-profile snow fox at the top with cursor-reactive dangling legs, mobs on top of the UI that can be dragged anywhere, snow-dusted pine trees, and clickable 26.4 icicles that break off and shatter.",
+      "The in-game title screen now uses only the Apple Music-style layout, over a real Minecraft Snowy Slopes mountain with a snow fox that tilts as it climbs and pounces on chickens, walking 3D mobs, icicles, string lights and snow. The big cover-art square is removed."
+    ]
+  },
+  {
     "version": "0.1.28",
     "items": [
       "Instance picker when installing mods from Discover (Modrinth and CurseForge) or the GitHub tab, pre-selecting your last-used instance with an option to always use it.",
