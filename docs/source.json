@@ -12,12 +12,22 @@
       "bundleIdentifier": "com.glchedmc.saturn.ios",
       "developerName": "GLCHD",
       "subtitle": "Minecraft Java launcher for iPhone",
-      "localizedDescription": "Saturn brings Minecraft: Java Edition to your iPhone with a clean Apple Music-style launcher (Home, Mods, Settings) and an optional Glass UI. Bundled mods for Minecraft 26.3: Saturn Companion, Fabric API, Sodium, Lithium, FerriteCore, GLCHD FPS Boost and 3D Items. Based on Angel Aura Amethyst (GPLv3); source is on the ios-v0.1.32 release.",
+      "localizedDescription": "Saturn brings Minecraft: Java Edition to your iPhone with a clean Apple Music-style launcher (Home, Mods, Settings) and an optional Glass UI. Bundled mods for Minecraft 26.3: Saturn Companion, Fabric API, Sodium, Lithium, FerriteCore, GLCHD FPS Boost and 3D Items. Based on Angel Aura Amethyst (GPLv3); source is on the ios-v0.1.33 release.",
       "iconURL": "https://glchedmc.github.io/saturn-releases/saturn-ios-icon.png",
       "tintColor": "#FA2D48",
       "category": "games",
       "screenshots": [],
       "versions": [
+        {
+          "version": "0.1.33",
+          "buildVersion": "33",
+          "date": "2026-12-24",
+          "localizedDescription": "Bundled Saturn Companion updated to 0.1.33: clean title screen with Essential's buttons as floating text along the bottom and Wardrobe/ads hidden, Mod Menu button as a frosted circle in the top-left corner, falling icicles that land at the exact bottom edge, punchable Christmas trees that regrow, and custom title screen colors.",
+          "downloadURL": "https://github.com/glchedmc/saturn-releases/releases/download/ios-v0.1.33/Saturn-0.1.33.ipa",
+          "size": 82223914,
+          "sha256": "af10bf79c2b81d562c5ca456c826eb754c4c3b4e3fe8c060e74d43126f16ef20",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.1.32",
           "buildVersion": "32",
