@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.1.31",
+    "items": [
+      "Rings Mod Loader (0.20.1-rings.1): Saturn's own Fabric-compatible mod loader fork, selectable in the New Instance picker and Settings.",
+      "Rings Smart Compat Mode relaxes strict Minecraft version checks so Fabric mods built for older versions can still load on new game updates.",
+      "Rings Mixin Quarantine isolates failing third-party Mixins and entrypoints and writes rings-report.json instead of crashing.",
+      "Unified Update menu on every mod row: Latest version for this game, Quick Update (26.x) (checks if a 26.x mod only needs a quick version bump and patches it with a reversible backup), and AI Update.",
+      "Installed mods now show their real .jar icons in the Mods list."
+    ]
+  },
+  {
     "version": "0.1.30",
     "items": [
       "Christmas Update polish: the real Minecraft 26.4 Frostbite 3D model with its outer layer, real 3D icicle block models, automatic gravity and fling physics so animals never get stuck at the top, fixed mob leg animation, clickable icicles, and the lounging fox tucked on the corner.",

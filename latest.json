@@ -1,23 +1,13 @@
 {
-  "version": "0.1.30",
-  "tag": "v0.1.30",
-  "publishedAt": "2026-12-24T01:12:13.444Z",
-  "notes": "Christmas Update polish with the real 26.4 Frostbite model and outer layer, 3D icicle block models, gravity/fling physics so animals never get stuck, fixed mob leg animation, clickable icicles, a lounging fox tucked on the corner, and a Snow amount setting. A full HSV color wheel for Accent, Main/Surface and Background colors with 2-stop custom gradients and 0-360 degree angle control. Plus the Admin UI Editor: Live Overlay Edit on launcher screens and a live F9 Admin Edit overlay inside Minecraft.",
+  "version": "0.1.31",
+  "tag": "v0.1.31",
+  "publishedAt": "2026-12-24T07:03:44.529Z",
+  "notes": "Rings Mod Loader (0.20.1-rings.1), Saturn's Fabric-compatible loader fork, with Smart Compat Mode and Mixin Quarantine. A unified Update menu on every mod (Latest version for this game, Quick Update (26.x), AI Update), and real mod icons in the Mods list.",
   "assets": {
     "mac-arm64": {
-      "name": "Saturn-0.1.30-arm64.zip",
-      "sha256": "649ef397a2ff057736c3ca19c62559dd531a2b6ab8179ae003190ca1a685f800",
-      "size": 115324872
-    },
-    "linux-appimage": {
-      "name": "Saturn-0.1.30-x86_64.AppImage",
-      "sha256": "ae69d7275b3d743e59e29084c99b4ae67eb3320679056900150ef9872cf0ebb5",
-      "size": 94826472
-    },
-    "linux-lite-appimage": {
-      "name": "Saturn-Lite-0.1.30-x86_64.AppImage",
-      "sha256": "d8933a5ca91caeb27a52b8b79a9802dc070020959e1558cfafebaff46473dc5e",
-      "size": 99315688
+      "name": "Saturn-0.1.31-arm64.zip",
+      "sha256": "fef3b82713278d9f4f82edbdc78a6a0ffdc73e3b9b22ad709ed9f4d3d46b0e37",
+      "size": 117100350
     }
   }
 }
