@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.1.32",
+    "items": [
+      "Shorts & Clips Studio: new Clips tab with a gallery of your screenshots, clips and recordings, plus a 9:16 vertical crop and trim exporter that writes 1080×1920 Shorts.",
+      "In game, F4 toggles the 9:16 Shorts framing guide (never saved into screenshots).",
+      "F6 snaps an instant 9:16 screenshot centered on your crosshair.",
+      "F10 drops a clip marker, or saves your OBS replay if the replay buffer is running.",
+      "Replay & Clip Studio 1.2.1 pairing: the Clips tab scans replaystudio/clips and replaystudio/renders, marks those files with a Replay Studio badge, and adds a one-click Install Replay Studio button."
+    ]
+  },
+  {
     "version": "0.1.31",
     "items": [
       "Rings Mod Loader (0.20.1-rings.1): Saturn's own Fabric-compatible mod loader fork, selectable in the New Instance picker and Settings.",

@@ -1,23 +1,13 @@
 {
-  "version": "0.1.31",
-  "tag": "v0.1.31",
-  "publishedAt": "2026-12-24T07:03:44.529Z",
-  "notes": "Rings Mod Loader (0.20.1-rings.1), Saturn's Fabric-compatible loader fork, with Smart Compat Mode and Mixin Quarantine. A unified Update menu on every mod (Latest version for this game, Quick Update (26.x), AI Update), and real mod icons in the Mods list.",
+  "version": "0.1.32",
+  "tag": "v0.1.32",
+  "publishedAt": "2026-12-24T17:35:09.999Z",
+  "notes": "Shorts & Clips Studio: a new Clips tab with a gallery and 1080×1920 9:16 crop/trim export, an in-game 9:16 framing guide on F4, instant 9:16 screenshots on F6, clip markers / OBS replay saves on F10, and Replay & Clip Studio 1.2.1 pairing.",
   "assets": {
     "mac-arm64": {
-      "name": "Saturn-0.1.31-arm64.zip",
-      "sha256": "fef3b82713278d9f4f82edbdc78a6a0ffdc73e3b9b22ad709ed9f4d3d46b0e37",
-      "size": 117100350
-    },
-    "linux-appimage": {
-      "name": "Saturn-0.1.31-x86_64.AppImage",
-      "sha256": "9cf12163eea15a950b01a99788eedd056c25a135a72cb4672949a78297b05deb",
-      "size": 96591848
-    },
-    "linux-lite-appimage": {
-      "name": "Saturn-Lite-0.1.31-x86_64.AppImage",
-      "sha256": "3659a630e908a03b384fbbc59c401b3d19a7cdda132e63c10fc8078e33240355",
-      "size": 101085160
+      "name": "Saturn-0.1.32-arm64.zip",
+      "sha256": "e2630a2669fbb65ada8b0ac4abca96a4cccd15d398647310f65087cce143a420",
+      "size": 117393549
     }
   }
 }
