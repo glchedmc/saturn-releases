@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.1.33",
+    "items": [
+      "Clean title screen: Essential's Host, Social, Pictures, Settings and Account are clean floating text (no boxes), evenly spaced along the bottom edge, in Multiplayer's soft style when idle and Singleplayer's gold highlight on hover. Wardrobe buttons and ads are hidden.",
+      "The Mod Menu button moved to the top-left corner as a matching frosted-circle icon.",
+      "Falling icicles now land at the exact bottom edge of the screen before shattering (in game and in the launcher).",
+      "Punchable Christmas trees: click or hold on a festive tree to crack it and break it down; it regrows after about 20 seconds.",
+      "Full Color Customizer in Settings > Appearance: sidebar, panels/cards, borders, text, buttons, and in-game title screen idle and hover colors, with a reset."
+    ]
+  },
+  {
     "version": "0.1.32",
     "items": [
       "Shorts & Clips Studio: new Clips tab with a gallery of your screenshots, clips and recordings, plus a 9:16 vertical crop and trim exporter that writes 1080×1920 Shorts.",

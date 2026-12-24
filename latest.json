@@ -1,23 +1,13 @@
 {
-  "version": "0.1.32",
-  "tag": "v0.1.32",
-  "publishedAt": "2026-12-24T17:35:09.999Z",
-  "notes": "Shorts & Clips Studio: a new Clips tab with a gallery and 1080×1920 9:16 crop/trim export, an in-game 9:16 framing guide on F4, instant 9:16 screenshots on F6, clip markers / OBS replay saves on F10, and Replay & Clip Studio 1.2.1 pairing.",
+  "version": "0.1.33",
+  "tag": "v0.1.33",
+  "publishedAt": "2026-12-24T20:09:41.412Z",
+  "notes": "Title screen cleanup: Essential Host, Social, Pictures, Settings and Account as evenly spaced floating text along the bottom edge (gold on hover), frosted-circle Mod Menu button top-left, icicles landing at the exact bottom edge, punchable Christmas trees that regrow after ~20 seconds, and a full per-element Color Customizer in Settings > Appearance.",
   "assets": {
     "mac-arm64": {
-      "name": "Saturn-0.1.32-arm64.zip",
-      "sha256": "e2630a2669fbb65ada8b0ac4abca96a4cccd15d398647310f65087cce143a420",
-      "size": 117393549
-    },
-    "linux-appimage": {
-      "name": "Saturn-0.1.32-x86_64.AppImage",
-      "sha256": "7a568539a68feb1db2574e3cefd45a20e19ca4ce3dc386c5df294b33ec523ef6",
-      "size": 96878568
-    },
-    "linux-lite-appimage": {
-      "name": "Saturn-Lite-0.1.32-x86_64.AppImage",
-      "sha256": "deeb9cd72a7024b23201689ea6274da0e9d954a3cf4078c0a7ffd0b70daec0e4",
-      "size": 101363688
+      "name": "Saturn-0.1.33-arm64.zip",
+      "sha256": "7b48c80e8f53b40cc9594725971b713cb76b379444b8fc72b61c809537312e53",
+      "size": 117416023
     }
   }
 }
