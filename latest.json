@@ -1,23 +1,13 @@
 {
-  "version": "0.1.29",
-  "tag": "v0.1.29",
-  "publishedAt": "2026-12-23T19:12:50.029Z",
-  "notes": "The Christmas Update brings snow, string lights, real 3D winter mobs (including the 26.4 Frostbite), your 3D player throwing snowballs, a lounging snow fox, draggable mobs, and breakable 26.4 icicles to the launcher, plus an Apple Music-style in-game title screen over a Snowy Slopes mountain with a climbing, pouncing snow fox. Toggle it in Settings > Appearance.",
+  "version": "0.1.30",
+  "tag": "v0.1.30",
+  "publishedAt": "2026-12-24T01:12:13.444Z",
+  "notes": "Christmas Update polish with the real 26.4 Frostbite model and outer layer, 3D icicle block models, gravity/fling physics so animals never get stuck, fixed mob leg animation, clickable icicles, a lounging fox tucked on the corner, and a Snow amount setting. A full HSV color wheel for Accent, Main/Surface and Background colors with 2-stop custom gradients and 0-360 degree angle control. Plus the Admin UI Editor: Live Overlay Edit on launcher screens and a live F9 Admin Edit overlay inside Minecraft.",
   "assets": {
     "mac-arm64": {
-      "name": "Saturn-0.1.29-arm64.zip",
-      "sha256": "a717a41a67f741a7c743eb415a4671f757a6c741f37ab7efb80c786223f76d77",
-      "size": 115264665
-    },
-    "linux-appimage": {
-      "name": "Saturn-0.1.29-x86_64.AppImage",
-      "sha256": "98da20a938919d743c99b3ccdbf059835618b0d8223199d220dbc0f9e9f690c4",
-      "size": 94769128
-    },
-    "linux-lite-appimage": {
-      "name": "Saturn-Lite-0.1.29-x86_64.AppImage",
-      "sha256": "0329e6ffd3adf477343cc211ad867ee25d2c7cb328b0a4e73c4c844dab731e72",
-      "size": 99270632
+      "name": "Saturn-0.1.30-arm64.zip",
+      "sha256": "649ef397a2ff057736c3ca19c62559dd531a2b6ab8179ae003190ca1a685f800",
+      "size": 115324872
     }
   }
 }

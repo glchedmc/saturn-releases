@@ -1,5 +1,14 @@
 [
   {
+    "version": "0.1.30",
+    "items": [
+      "Christmas Update polish: the real Minecraft 26.4 Frostbite 3D model with its outer layer, real 3D icicle block models, automatic gravity and fling physics so animals never get stuck at the top, fixed mob leg animation, clickable icicles, and the lounging fox tucked on the corner.",
+      "New Snow amount setting: Off, Light, Normal or Heavy.",
+      "A full HSV color wheel picker for the Accent, Main/Surface and Background colors, plus 2-stop custom gradients with 0-360 degree angle control and automatic text contrast on light backgrounds.",
+      "Admin UI Editor: a hidden Admin Access unlock in Settings > Accounts & Keys, Live Overlay Edit on the real launcher screens, and a live F9 / Admin Edit overlay inside Minecraft (Title Screen, Pause Menu, HUD and menus) with Move/Resize, Drop Pin and Mark Section notes synced to the private GitHub changelog."
+    ]
+  },
+  {
     "version": "0.1.29",
     "title": "The Christmas Update",
     "items": [

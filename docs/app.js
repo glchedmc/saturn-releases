@@ -50,7 +50,8 @@
       if (list.length) {
         list.sort((a, b) => cmp(b.tag_name, a.tag_name));
         const r = list[0];
-        return { version: r.tag_name.replace(/^v/, ''), tag: r.tag_name, date: r.published_at, assets: r.assets.map((a) => ({ name: a.name, size: a.size, url: a.browser_download_url })) };
+        const map = (x) => ({ version: x.tag_name.replace(/^v/, ''), tag: x.tag_name, date: x.published_at, assets: x.assets.map((a) => ({ name: a.name, size: a.size, url: a.browser_download_url })) });
+        return { ...map(r), older: list.slice(1).map(map) };
       }
     } catch (e) { /* fall through */ }
     const j = await getJSON(`${API}/contents/latest.json?ref=main`).then(async () => {
@@ -65,15 +66,24 @@
     const v = rel.version.replace(/\./g, '\\.');
     const find = (re) => rel.assets.find((a) => re.test(a.name)) || null;
     const guess = (name) => ({ name, size: 0, url: DL(rel.tag, name) });
-    const pick = (re, fallback) => find(re) || (rel.assets.length ? null : guess(fallback));
+    // If the newest release doesn't have a file yet (e.g. Linux builds still being added), use the newest older release that does.
+    const older = (kind) => {
+      for (const o of rel.older || []) {
+        const ov = o.version.replace(/\./g, '\\.');
+        const a = o.assets.find((x) => kind(ov).test(x.name));
+        if (a) return { ...a, version: o.version };
+      }
+      return null;
+    };
+    const pick = (kind, fallback) => find(kind(v)) || older(kind) || (rel.assets.length ? null : guess(fallback));
     return {
-      macArm: pick(new RegExp(`^Saturn-${v}-arm64\\.zip$`), `Saturn-${rel.version}-arm64.zip`),
-      macArmTar: pick(new RegExp(`^Saturn-${v}-arm64\\.tar\\.xz$`), `Saturn-${rel.version}-arm64.tar.xz`),
-      macIntel: pick(new RegExp(`^Saturn-${v}-mac-x64\\.tar\\.xz$`), `Saturn-${rel.version}-mac-x64.tar.xz`),
-      linuxApp: pick(new RegExp(`^Saturn-${v}-x86_64\\.AppImage$`), `Saturn-${rel.version}-x86_64.AppImage`),
-      linuxTar: pick(new RegExp(`^Saturn-${v}-x64\\.tar\\.xz$`), `Saturn-${rel.version}-x64.tar.xz`),
-      liteApp: pick(new RegExp(`^Saturn-Lite-${v}-x86_64\\.AppImage$`), `Saturn-Lite-${rel.version}-x86_64.AppImage`),
-      liteDeb: pick(new RegExp(`^Saturn-Lite-${v}-amd64\\.deb$`), `Saturn-Lite-${rel.version}-amd64.deb`),
+      macArm: pick((v) => new RegExp(`^Saturn-${v}-arm64\\.zip$`), `Saturn-${rel.version}-arm64.zip`),
+      macArmTar: pick((v) => new RegExp(`^Saturn-${v}-arm64\\.tar\\.xz$`), `Saturn-${rel.version}-arm64.tar.xz`),
+      macIntel: pick((v) => new RegExp(`^Saturn-${v}-mac-x64\\.tar\\.xz$`), `Saturn-${rel.version}-mac-x64.tar.xz`),
+      linuxApp: pick((v) => new RegExp(`^Saturn-${v}-x86_64\\.AppImage$`), `Saturn-${rel.version}-x86_64.AppImage`),
+      linuxTar: pick((v) => new RegExp(`^Saturn-${v}-x64\\.tar\\.xz$`), `Saturn-${rel.version}-x64.tar.xz`),
+      liteApp: pick((v) => new RegExp(`^Saturn-Lite-${v}-x86_64\\.AppImage$`), `Saturn-Lite-${rel.version}-x86_64.AppImage`),
+      liteDeb: pick((v) => new RegExp(`^Saturn-Lite-${v}-amd64\\.deb$`), `Saturn-Lite-${rel.version}-amd64.deb`),
     };
   }
 
@@ -84,9 +94,12 @@
     [/^(Saturn(?:-Lite)?)-.*-x64\.tar\.xz$/, 'Tarball (.tar.xz)'],
   ];
 
-  function renderPackages(rel) {
+  function renderPackages(newestRel) {
     const grid = document.getElementById('pkgGrid');
     grid.innerHTML = '';
+    // Linux packages may lag the newest (Mac-first) release; fall back to the newest release that has them.
+    const isLinuxPkg = (x) => /\.(deb|rpm|pacman)$/.test(x.name) || /^Saturn(-Lite)?-[\d.]+-x64\.tar\.xz$/.test(x.name);
+    const rel = [newestRel, ...(newestRel.older || [])].find((r) => r.assets.some(isLinuxPkg)) || newestRel;
     for (const lite of [false, true]) {
       const col = document.createElement('div');
       const h = document.createElement('h4');
@@ -97,7 +110,8 @@
         if (!a) continue;
         const row = document.createElement('div');
         row.className = 'pkg';
-        row.innerHTML = `<span>${label}<span class="size">${mb(a.size)}</span></span><a href="${a.url}"><i data-lucide="download"></i>Download</a>`;
+        const pv = rel.version !== newestRel.version ? ` · ${rel.version}` : '';
+        row.innerHTML = `<span>${label}<span class="size">${mb(a.size)}${pv}</span></span><a href="${a.url}"><i data-lucide="download"></i>Download</a>`;
         col.appendChild(row);
       }
       grid.appendChild(col);
@@ -109,7 +123,7 @@
     const f = files(rel);
     document.querySelectorAll('[data-file]').forEach((el) => {
       const a = f[el.dataset.file];
-      if (a) { el.href = a.url; el.removeAttribute('aria-disabled'); if (a.size && el.classList.contains('btn')) el.title = `${a.name} · ${mb(a.size)}`; }
+      if (a) { el.href = a.url; el.removeAttribute('aria-disabled'); if (a.size && el.classList.contains('btn')) el.title = `${a.name} · ${mb(a.size)}`; el.dataset.assetVersion = a.version || rel.version; }
       else { el.href = `https://github.com/${OWNER}/${REPO}/releases`; }
     });
     const date = rel.date ? new Date(rel.date).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' }) : '';
@@ -130,6 +144,16 @@
     else { label.textContent = 'See downloads'; btn.href = '#downloads'; sub.textContent = os === 'windows' || os === 'android' || os === 'ios' ? 'Saturn runs on Mac and Linux.' : ''; }
     document.querySelectorAll(`[data-os="${os}"]`).forEach((el) => el.classList.add('mine'));
     if (os.startsWith('mac')) document.querySelector('.steps[data-os="mac"]').classList.add('mine');
+    // Mark buttons whose file comes from an older release (e.g. Linux while its new build is still being added).
+    document.querySelectorAll('.card [data-file]').forEach((el) => {
+      const card = el.closest('.card');
+      let note = card.querySelector('.older-note');
+      const av = el.dataset.assetVersion;
+      if (av && av !== rel.version) {
+        if (!note) { note = document.createElement('p'); note.className = 'note older-note'; card.appendChild(note); }
+        note.textContent = `${rel.version} for this platform is being added shortly. This downloads ${av}.`;
+      } else if (note && el.classList.contains('btn')) note.remove();
+    });
     renderPackages(rel);
     document.querySelectorAll('#log .entry').forEach((e) => {
       const tag = e.querySelector('.latest');
