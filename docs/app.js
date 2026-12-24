@@ -91,7 +91,7 @@
     [/^(Saturn(?:-Lite)?)-.*-amd64\.deb$/, 'Debian / Ubuntu (.deb)'],
     [/^(Saturn(?:-Lite)?)-.*-x86_64\.rpm$/, 'Fedora / openSUSE (.rpm)'],
     [/^(Saturn(?:-Lite)?)-.*-x86_64\.pacman$/, 'Arch / Manjaro (.pacman)'],
-    [/^(Saturn(?:-Lite)?)-.*-x64\.tar\.xz$/, 'Tarball (.tar.xz)'],
+    [/^(Saturn(?:-Lite)?)-[\d.]+-x64\.tar\.xz$/, 'Tarball (.tar.xz)'],
   ];
 
   function renderPackages(newestRel) {
