@@ -1,5 +1,15 @@
 [
   {
+    "version": "0.1.34",
+    "items": [
+      "Interactive Server Console: now the first (default) tab on servers, with a command input, command history, auto-scroll, and quick Save world, List players and Stop server buttons.",
+      "Join Address card right on server pages: localhost, your LAN IP, your playit.gg public address and your custom link, each with one-click Copy.",
+      "One-click playit.gg public tunnel: downloads the official playit agent, sets it up with a claim link, and includes a custom-link DNS helper.",
+      "One-click GitHub Server Page publisher: publish https://<user>.github.io/<repo>/ with a Copy Address button, a 3-step join guide, the Required Mods list and a .mrpack modpack download.",
+      "Mac only: Linux Lite stays on 0.1.33 and regular Linux stays on 0.1.32."
+    ]
+  },
+  {
     "version": "0.1.33",
     "items": [
       "Clean title screen: Essential's Host, Social, Pictures, Settings and Account are clean floating text (no boxes), evenly spaced along the bottom edge, in Multiplayer's soft style when idle and Singleplayer's gold highlight on hover. Wardrobe buttons and ads are hidden.",

@@ -1,18 +1,13 @@
 {
-  "version": "0.1.33",
-  "tag": "v0.1.33",
-  "publishedAt": "2026-12-24T20:09:41.412Z",
-  "notes": "Title screen cleanup: Essential Host, Social, Pictures, Settings and Account as evenly spaced floating text along the bottom edge (gold on hover), frosted-circle Mod Menu button top-left, icicles landing at the exact bottom edge, punchable Christmas trees that regrow after ~20 seconds, and a full per-element Color Customizer in Settings > Appearance.",
+  "version": "0.1.34",
+  "tag": "v0.1.34",
+  "publishedAt": "2026-12-25T04:15:00.312Z",
+  "notes": "Server update (Mac): interactive Server Console as the first tab on servers, a Join Address card with localhost, LAN IP, playit.gg public address and custom link, one-click playit.gg public tunnel, and a one-click GitHub Server Page publisher with modpack download.",
   "assets": {
     "mac-arm64": {
-      "name": "Saturn-0.1.33-arm64.zip",
-      "sha256": "7b48c80e8f53b40cc9594725971b713cb76b379444b8fc72b61c809537312e53",
-      "size": 117416023
-    },
-    "linux-lite-appimage": {
-      "name": "Saturn-Lite-0.1.33-x86_64.AppImage",
-      "sha256": "6070b474ea4e2409fbb458100702dc6f7981809d23437f2806e051fffa5870a7",
-      "size": 101380072
+      "name": "Saturn-0.1.34-arm64.zip",
+      "sha256": "5921e486f41c0e7e824dfa027cf868a9f7cc74af2469882cc1017881b6b3efaf",
+      "size": 117436064
     }
   }
 }
