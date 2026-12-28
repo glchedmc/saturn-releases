@@ -1,5 +1,14 @@
 [
   {
+    "version": "0.1.36",
+    "items": [
+      "Fixed the macOS window buttons (close, minimize, zoom) spilling out of the collapsed sidebar: the button group is now centered inside the collapsed sidebar at every text size (Small, Default and Large).",
+      "Fixed the hidden sidebar leaving an empty column on the left in the Clean look.",
+      "Christmas mode is removed: no more Christmas lights, icicles, snow or winter animals in the launcher, the Settings toggle is gone, and the in-game title screen decorations are turned off.",
+      "Mac only: Linux Lite stays on 0.1.33 and regular Linux stays on 0.1.32."
+    ]
+  },
+  {
     "version": "0.1.35",
     "items": [
       "Clips & Photo Studio: browse, trim, edit and export gameplay clips, renders and custom-POV photos, including everything saved by Replay & Clip Studio.",

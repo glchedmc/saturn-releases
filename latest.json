@@ -1,13 +1,13 @@
 {
-  "version": "0.1.35",
-  "tag": "v0.1.35",
-  "publishedAt": "2026-12-28T17:42:35.000Z",
-  "notes": "Clips & Photo Studio, full-screen Pro NLE Editor (Edit/Color/Titles/Audio/Deliver, 6 tracks, Fairlight mixer, Pop-Out mode), one-click multi-platform posting with Discord auto-compress, iTunes online song search, in-game social sync, UI polish pass, and bundled Replay & Clip Studio 1.4.1 (MC 26.3 & 26.4). Mac only.",
+  "version": "0.1.36",
+  "tag": "v0.1.36",
+  "publishedAt": "2026-12-28T19:05:56.000Z",
+  "notes": "Mac traffic lights now sit centered inside the collapsed sidebar at every text size, the hidden sidebar no longer leaves an empty column in the Clean look, Christmas mode is removed from the launcher, the in-game title screen and the download page, and Replay & Clip Studio 1.4.1 stays bundled (MC 26.3 & 26.4). Mac only.",
   "assets": {
     "mac-arm64": {
-      "name": "Saturn-0.1.35-arm64.zip",
-      "sha256": "a669e04786372525128e1fd73503a7de3fd27dbbc91b8093b276c53c48a1a99c",
-      "size": 118204718
+      "name": "Saturn-0.1.36-arm64.zip",
+      "sha256": "5ca8bb8016bef9b7ae31fa5c8509603a8a0eb83f4168a756c4d3739b1e1f8cb5",
+      "size": 118145695
     }
   }
 }
