@@ -1,5 +1,18 @@
 [
   {
+    "version": "0.1.35",
+    "items": [
+      "Clips & Photo Studio: browse, trim, edit and export gameplay clips, renders and custom-POV photos, including everything saved by Replay & Clip Studio.",
+      "Full-screen Pro NLE Editor with Edit, Color, Titles, Audio and Deliver pages, a 6-track timeline (Game Audio, Simple Voice Chat, Mic and Music tracks), Lift/Gamma/Gain color wheels with 8 LUTs, a Fairlight-style audio mixer, and Pop-Out window mode.",
+      "One-click multi-platform posting, with Discord auto-compress so uploads fit Discord's size limit.",
+      "Online song search powered by iTunes: add 30-second previews, paste a direct audio link, or drop in your own .mp3 or .m4a. No yt-dlp required.",
+      "In-game social account sync for posting.",
+      "UI polish pass across the Clips Studio and Pro Editor: cleaner alignment, padding, active chip states, timeline and waveform polish.",
+      "Bundled Replay & Clip Studio 1.4.1 for Minecraft 26.3 and 26.4.",
+      "Mac only: Linux Lite stays on 0.1.33 and regular Linux stays on 0.1.32."
+    ]
+  },
+  {
     "version": "0.1.34",
     "items": [
       "Interactive Server Console: now the first (default) tab on servers, with a command input, command history, auto-scroll, and quick Save world, List players and Stop server buttons.",

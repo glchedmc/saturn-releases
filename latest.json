@@ -1,13 +1,13 @@
 {
-  "version": "0.1.34",
-  "tag": "v0.1.34",
-  "publishedAt": "2026-12-25T04:15:00.312Z",
-  "notes": "Server update (Mac): interactive Server Console as the first tab on servers, a Join Address card with localhost, LAN IP, playit.gg public address and custom link, one-click playit.gg public tunnel, and a one-click GitHub Server Page publisher with modpack download.",
+  "version": "0.1.35",
+  "tag": "v0.1.35",
+  "publishedAt": "2026-12-28T17:42:35.000Z",
+  "notes": "Clips & Photo Studio, full-screen Pro NLE Editor (Edit/Color/Titles/Audio/Deliver, 6 tracks, Fairlight mixer, Pop-Out mode), one-click multi-platform posting with Discord auto-compress, iTunes online song search, in-game social sync, UI polish pass, and bundled Replay & Clip Studio 1.4.1 (MC 26.3 & 26.4). Mac only.",
   "assets": {
     "mac-arm64": {
-      "name": "Saturn-0.1.34-arm64.zip",
-      "sha256": "5921e486f41c0e7e824dfa027cf868a9f7cc74af2469882cc1017881b6b3efaf",
-      "size": 117436064
+      "name": "Saturn-0.1.35-arm64.zip",
+      "sha256": "a669e04786372525128e1fd73503a7de3fd27dbbc91b8093b276c53c48a1a99c",
+      "size": 118204718
     }
   }
 }
